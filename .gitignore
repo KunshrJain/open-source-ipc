@@ -1,0 +1,8 @@
+/ipc/build/
+/ipc/bin/
+snap_ipc_demo
+snap.sock
+*.o
+*.a
+*.so
+.DS_Store
